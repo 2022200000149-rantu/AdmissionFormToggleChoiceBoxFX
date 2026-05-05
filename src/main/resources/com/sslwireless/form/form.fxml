@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.sslwireless.form.FormController">
+   <children>
+      <Label layoutX="174.0" layoutY="14.0" prefHeight="47.0" prefWidth="249.0" text="Admission Form">
+         <font>
+            <Font name="System Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="121.0" layoutY="81.0" text="Name" />
+      <Label layoutX="121.0" layoutY="141.0" text="Program" />
+      <ChoiceBox fx:id="programChoiceBox" layoutX="121.0" layoutY="168.0" prefWidth="150.0" />
+      <Label layoutX="124.0" layoutY="218.0" text="Gender Toggle" />
+      <RadioButton layoutX="124.0" layoutY="242.0" mnemonicParsing="false" text="Male">
+         <toggleGroup>
+            <ToggleGroup fx:id="genderToggle" />
+         </toggleGroup></RadioButton>
+      <RadioButton layoutX="215.0" layoutY="242.0" mnemonicParsing="false" text="Female" toggleGroup="$genderToggle" />
+      <TextArea fx:id="bioTextArea" layoutX="121.0" layoutY="307.0" prefHeight="72.0" prefWidth="200.0" />
+      <Label layoutX="121.0" layoutY="276.0" text="Bio" />
+      <Label layoutX="392.0" layoutY="85.0" text="Password" />
+      <PasswordField fx:id="passwordField" layoutX="390.0" layoutY="108.0" />
+      <CheckBox fx:id="agreeCheckBox" layoutX="392.0" layoutY="159.0" mnemonicParsing="false" text="I agree to admit" />
+      <Separator layoutX="335.0" layoutY="109.0" orientation="VERTICAL" prefHeight="200.0" />
+      <TextField fx:id="nameTextField" layoutX="113.0" layoutY="108.0" />
+      <Button layoutX="428.0" layoutY="255.0" mnemonicParsing="false" onAction="#saveEventButton" text="Save" />
+   </children>
+</AnchorPane>
